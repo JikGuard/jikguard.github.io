@@ -8,7 +8,7 @@ tags: Android startup-performance game-protection
 
 Compare two Android release builds on the same phone and find out whether protection adds to the time players spend waiting.<!-- more -->
 
-![Android game startup time before and after protection](/assets/res/2026/android-game-startup-cover-v2.png)
+<img src="/assets/res/2026/android-game-startup-cover-v2.png" alt="Android game startup time before and after protection" style="display: block; max-width: 100%; height: auto; margin: 0 auto;">
 
 Say you add protection to an Android release build. On your test phone, the logo appears as quickly as before, but it takes longer for the Play button to respond. If you timed only the first frame, you would miss the extra wait.
 
@@ -18,7 +18,7 @@ Game protection can change startup time. The effect depends on the game, device,
 
 Pick two milestones before you start testing. The **first frame** is the app's first rendered frame as measured by Android. It might show a logo or loading screen. The **ready-to-play milestone** is when they can take the first action you expect, such as tapping Play on the main menu. Check that the button actually responds.
 
-![Android game startup timeline showing first-frame display and ready-to-play response time](/assets/res/2026/android-game-startup-timing.png)
+<img src="/assets/res/2026/android-game-startup-timing.png" alt="Android game startup timeline showing first-frame display and ready-to-play response time" style="display: block; max-width: 100%; height: auto; margin: 0 auto;">
 
 Android reports the first milestone as time to initial display (TTID). If you use Android's time to full display (TTFD), check that the game calls `reportFullyDrawn()` when the interface is usable. A game that reports this while its opening menu is still loading will give you a shorter reading than the wait players experience. See [Android's app startup guide](https://developer.android.com/topic/performance/issues/launch-time).
 
