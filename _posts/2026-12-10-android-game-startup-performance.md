@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Does Android Game Protection Slow Down Startup?"
-date: 2026-12-10 08:30:00 +0800
+date: 2026-12-10 16:30:00 +0800
 categories: game-protection
 tags: Android startup-performance game-protection
 ---
